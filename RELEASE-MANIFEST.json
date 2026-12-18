@@ -1,7 +1,7 @@
 {
-  "version": "1.0.5",
-  "sourceCommit": "c349658b54a0a5bb8e7dee6127de1c7ce37dcff3",
-  "artifactSHA256": "cdcb2018b0d744f32a9698496e877bb727673e1eb4df9b684da2a32c3686bf50",
+  "version": "1.0.6",
+  "sourceCommit": "50bf11609ba4d4899ec1e5f10392c6f136887372",
+  "artifactSHA256": "8d8995656782a5d57c2d7ec0875d21307ebbf656077c9ace5467a5a5648f1a01",
   "architectures": [
     "arm64"
   ],
